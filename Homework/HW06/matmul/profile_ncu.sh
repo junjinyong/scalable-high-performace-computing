@@ -1,0 +1,1 @@
+salloc -N 1 --partition class1 --exclusive --gres=gpu:4 mpirun --bind-to none -mca btl ^openib -npernode 1 numactl --physcpubind 0-31 ncu --kernel-name multiply --launch-skip 15 --launch-count 1 --set full --export profile_output.ncu-rep -f ./main -n 5 -v 65536 4096 4096

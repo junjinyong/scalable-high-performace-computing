@@ -1,0 +1,1 @@
+salloc -N 1 --partition class1 --exclusive --gres=gpu:4 mpirun --bind-to none -mca btl ^openib -npernode 1 numactl --physcpubind 0-31 nsys profile -t cuda,nvtx,mpi --stats=true --force-overwrite true -o profile_output ./main -n 5 -v 65536 4096 4096
