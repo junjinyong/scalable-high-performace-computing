@@ -1,2 +1,2 @@
-# high-performace-computing
-SNU High Performace Computing Lecture
+# scalable-high-performace-computing
+SNU Scalable High Performace Computing Lecture
